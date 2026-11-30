@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack project
-        run: unzip -o PrivacyBlur.zip
+        run: unzip -o "Privacy Blur.zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
